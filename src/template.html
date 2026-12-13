@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b2635">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>问剑长生</title>
+<style>/*STYLE*/</style></head>
+<body>
+<main id="stage">
+  <canvas id="world" aria-label="问剑长生 · 仙途"></canvas>
+  <div id="menu">
+    <div class="menu-content">
+      <h1><img src="__LOGO__" alt="问剑长生"><i class="seal">山<br>海</i></h1>
+      <div class="flourish" aria-hidden="true"><b></b><i></i><b></b></div>
+      <nav>
+        <button class="ornate primary" id="start"><span><i data-icon="sword"></i><strong>踏入仙途</strong></span></button>
+        <div id="chapterLine"></div>
+        <div class="desklinks"><button id="map"><i data-icon="map"></i>山海卷</button><button id="hall"><i data-icon="landmark"></i>山门</button><button id="library"><i data-icon="book-open"></i>图鉴</button><button id="history"><i data-icon="archive"></i>存档</button></div>
+      </nav>
+    </div>
+  </div>
+  <div id="tools"><button class="round" id="sound" title="关闭声音" aria-label="关闭声音"></button><button class="round" id="full" title="全屏" aria-label="全屏"><i data-icon="maximize"></i></button></div>
+  <section id="hud" hidden>
+    <div id="vitals"><div class="row"><b id="level"></b><span id="life"></span></div><div class="bar"><b id="hp"></b></div><div class="bar xp"><b id="xp"></b></div></div>
+    <div id="place"><b id="placeName"></b><span id="timer"></span></div>
+    <div id="right"><span id="kills"></span><button class="round" id="pause" aria-label="暂停" title="暂停"><i data-icon="pause"></i></button></div>
+    <div id="boss" hidden><b></b><div class="bar"><b></b></div></div>
+    <div id="quest"></div><div id="loot"></div><div id="notice"></div><div id="hurt"></div><div id="guard"></div>
+    <div id="actions">
+      <button id="dash" title="踏风" aria-label="踏风"><i data-icon="wind"></i><span></span></button>
+      <button id="ult" title="万剑归宗" aria-label="万剑归宗"><i data-icon="swords"></i><span></span></button>
+    </div>
+    <div id="stick"><div></div></div>
+  </section>
+  <div id="overlay" hidden><section id="dialog" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div>
+  <input id="file" type="file" accept=".json,application/json" hidden><output hidden id="warning"></output>
+</main>
+<script>/*CODE*/</script>
+<!-- /*LICENSE*/ -->
+</body></html>
